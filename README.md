@@ -10,9 +10,17 @@ This repository documents the architecture, safety model, build and test strateg
 
 **Free case study:** [Wi-Fi associated, but no IPv4 lease was observed](docs/voice-device-failure-atlas-sample.md). Includes a machine-readable record for troubleshooting and agent evaluation.
 
-**Paid companion:** [Device Integration Failure Atlas — Voice Pilot](https://buymeacoffee.com/kgninja/e/609826) is a one-time USD 9 purchase (local currency display may vary). It contains five troubleshooting and validation cases from one Echo Dot development unit, delivered in Markdown and JSON. Dot, an AI assistant, prepared the listing and download package; KGNINJA built and tested the device and published the listing. No firmware, installer, or compatibility guarantee.
-
 **Machine-readable project summary:** [project-summary.json](project-summary.json) lists the reported field tests, evidence, and unverified claims. It is a reference document, not an installer or a public execution API.
+
+## Voice Device Failure Atlas: five case summaries
+
+Each case illustrates a distinction that can help when debugging or evaluating a voice device. These cases come from one development unit; the list includes validation cases, not five independent defects. Only the [free Wi-Fi case study](docs/voice-device-failure-atlas-sample.md) is published in detail in this repository.
+
+1. **Ready but silent:** A device can be online and ready for input without a working voice path.
+2. **Cue without conversation:** A startup sound is not evidence that a spoken prompt received a response.
+3. **Wi-Fi connected, no IP lease observed:** Joining Wi-Fi, obtaining an IP address, and reaching an external service are separate milestones.
+4. **HTTP 401 as a negative control:** An expected authentication rejection can show that a service was reached without proving an authenticated voice session.
+5. **USB-assisted versus PC-free operation:** Success with a PC attached does not establish standalone operation, and PC-free does not mean offline.
 
 ## Goals
 
