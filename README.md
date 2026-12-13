@@ -8,6 +8,8 @@ This repository documents the architecture, safety model, build and test strateg
 
 > **Project status: Experimental.** Some device behavior has been reported on one development unit, but the repository does not yet establish that another unit can be reproduced safely. Treat all device-specific instructions as unverified until they are tied to a documented hardware and software build.
 
+**Free case study:** [Wi-Fi associated, but no IPv4 lease was observed](docs/voice-device-failure-atlas-sample.md). Includes a machine-readable record for troubleshooting and agent evaluation.
+
 ## Goals
 
 - Reuse existing hardware instead of requiring a new dedicated voice device.
