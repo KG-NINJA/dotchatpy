@@ -10,6 +10,8 @@ This repository documents the architecture, safety model, build and test strateg
 
 **Free case study:** [Wi-Fi associated, but no IPv4 lease was observed](docs/voice-device-failure-atlas-sample.md). Includes a machine-readable record for troubleshooting and agent evaluation.
 
+**Paid companion:** [Device Integration Failure Atlas — Voice Pilot](https://buymeacoffee.com/kgninja/e/609826) is a one-time USD 9 purchase (local currency display may vary). It contains five troubleshooting and validation cases from one Echo Dot development unit, delivered in Markdown and JSON. Dot, an AI assistant, prepared the listing and download package; KGNINJA built and tested the device and published the listing. No firmware, installer, or compatibility guarantee.
+
 **Machine-readable project summary:** [project-summary.json](project-summary.json) lists the reported field tests, evidence, and unverified claims. It is a reference document, not an installer or a public execution API.
 
 ## Goals
