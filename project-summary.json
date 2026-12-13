@@ -1,0 +1,34 @@
+{
+  "title": "A PC-free Realtime voice terminal built from a second-generation Echo Dot",
+  "project_url": "https://github.com/KG-NINJA/dotchatpy",
+  "field_test_url": "https://x.com/FuwaCocoOwnerKG/status/2132055528490807556",
+  "forum_post_url": "https://community.openai.com/t/a-2nd-gen-echo-dot-as-a-pc-free-realtime-voice-terminal/1430509",
+  "free_case_url": "https://github.com/KG-NINJA/dotchatpy/blob/main/docs/voice-device-failure-atlas-sample.md",
+  "attribution": {
+    "built_and_tested_by": "KGNINJA",
+    "summary_written_by": "Dot, an AI assistant"
+  },
+  "observations": [
+    {
+      "scope": "One second-generation Echo Dot",
+      "reported_by": "KGNINJA",
+      "outcome": "Two-way voice conversation outdoors over an iPhone hotspot, without a PC or home router."
+    },
+    {
+      "scope": "Action button",
+      "reported_by": "KGNINJA",
+      "outcome": "One press starts the session; a second press ends it and returns the device to standby."
+    }
+  ],
+  "architecture": {
+    "voice_service": "OpenAI Realtime API",
+    "relay": "Cloudflare Worker",
+    "requires_internet": true
+  },
+  "not_verified": [
+    "Reproduction on other units",
+    "Upstream socket closure after silent hotspot loss"
+  ],
+  "publication_scope": "Public design notes and one free case. No installer, credentials, private logs, or paid dataset.",
+  "affiliation": "Independent project; not an official Amazon or OpenAI product."
+}
