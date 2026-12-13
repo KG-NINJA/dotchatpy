@@ -10,6 +10,8 @@ This repository documents the architecture, safety model, build and test strateg
 
 **Free case study:** [Wi-Fi associated, but no IPv4 lease was observed](docs/voice-device-failure-atlas-sample.md). Includes a machine-readable record for troubleshooting and agent evaluation.
 
+**Machine-readable project summary:** [project-summary.json](project-summary.json) lists the reported field tests, evidence, and unverified claims. It is a reference document, not an installer or a public execution API.
+
 ## Goals
 
 - Reuse existing hardware instead of requiring a new dedicated voice device.
