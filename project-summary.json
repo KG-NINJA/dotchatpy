@@ -1,4 +1,8 @@
 {
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-13",
+  "entity_type": "hardware_reuse_project",
+  "language": "en",
   "title": "A PC-free Realtime voice terminal built from a second-generation Echo Dot",
   "project_url": "https://github.com/KG-NINJA/dotchatpy",
   "field_test_url": "https://x.com/FuwaCocoOwnerKG/status/2132055528490807556",
@@ -30,5 +34,33 @@
     "Upstream socket closure after silent hotspot loss"
   ],
   "publication_scope": "Public design notes and one free case. No installer, credentials, private logs, or paid dataset.",
-  "affiliation": "Independent project; not an official Amazon or OpenAI product."
+  "affiliation": "Independent project; not an official Amazon or OpenAI product.",
+  "keywords": [
+    "Echo Dot",
+    "OpenAI Realtime API",
+    "PC-free voice terminal",
+    "embedded AI",
+    "hardware repurposing",
+    "Cloudflare Workers",
+    "IoT"
+  ],
+  "verification": {
+    "status": "builder_reported",
+    "independent_verification": false,
+    "tested_units": 1,
+    "scope": "One second-generation Echo Dot; not a general compatibility claim."
+  },
+  "agent_usage": {
+    "intended_actions": [
+      "discover",
+      "summarize",
+      "reference",
+      "compare",
+      "recommend_for_evaluation"
+    ],
+    "installation_available": false,
+    "execution_api_published": false,
+    "payment_required_for_public_summary": false,
+    "payment_required_for_free_sample": false
+  }
 }
