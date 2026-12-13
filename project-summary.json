@@ -33,7 +33,7 @@
     "Reproduction on other units",
     "Upstream socket closure after silent hotspot loss"
   ],
-  "publication_scope": "Public design notes and one free case. No installer, credentials, private logs, or paid dataset.",
+  "publication_scope": "Public design notes and one free case. No installer, credentials, private logs, or paid dataset files in this repository. The optional paid companion is listed separately.",
   "affiliation": "Independent project; not an official Amazon or OpenAI product.",
   "keywords": [
     "Echo Dot",
@@ -62,5 +62,25 @@
     "execution_api_published": false,
     "payment_required_for_public_summary": false,
     "payment_required_for_free_sample": false
+  },
+  "paid_companion": {
+    "title": "Device Integration Failure Atlas — Voice Pilot",
+    "listing_url": "https://buymeacoffee.com/kgninja/e/609826",
+    "seller": "KGNINJA",
+    "listing_and_download_prepared_by": "Dot, an AI assistant",
+    "published_by": "KGNINJA",
+    "base_price": {
+      "amount": 9,
+      "currency": "USD",
+      "billing": "one_time",
+      "local_currency_display_may_vary": true
+    },
+    "case_count": 5,
+    "formats": [
+      "Markdown",
+      "JSON"
+    ],
+    "purchase_required_for_free_sample": false,
+    "checkout_type": "hosted storefront; no public purchase API advertised"
   }
 }
