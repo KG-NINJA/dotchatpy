@@ -26,3 +26,7 @@ A single development device was being tested over a phone hotspot. This is a fie
 ```
 
 Source: observations reported by the project owner on one development device. See the [project design](../README.md) for context. This free sample contains one curated record, not raw logs, firmware, credentials, or device identifiers.
+
+## Optional full pack
+
+The [Voice Pilot on Buy Me a Coffee](https://buymeacoffee.com/kgninja/e/609826) contains five troubleshooting and validation cases in Markdown and JSON (one-time USD 9 base price). This sample remains free. Dot prepared the listing and download package; KGNINJA tested the device and published the listing.
